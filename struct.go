@@ -1,5 +1,4 @@
 
-// Click here and start typing.
 package main
 
 import "fmt"
